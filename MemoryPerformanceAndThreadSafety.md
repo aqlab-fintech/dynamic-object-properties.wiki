@@ -1,6 +1,10 @@
-##Memory, Performance and Thread Safety
+## Memory, Performance and Thread Safety
 [ObjectProperty]() instances should be cached by users' application code. Re-creating the same [ObjectProperty]() instances do not have any benefit.
 
-DOP does not impose any restriction for thread-safety. It is thread-safe if the access to the underlying object is thread-safe.
+Regarding thread safety
+1. It is developers' responsibility to make sure the object that is backing the property is thread-safe
+2. Custom implementation or [FunctionalProperty]() are as safe as the implementation / the functions provided.
 
-DOP is a generic property descriptor framework. It is more like a different way of managing direct access. There are additional calls on the stack but otherwise the performance impact is minimal (except for [BeanProperty]() - we cover this in the next section).
+Using DOP introduces additional calls on the stack. Other than that the performance is equivalent to compile-time static access.
+
+Creation of certain property types may have overhead at creation. Consult the corresponding API documentation for details.

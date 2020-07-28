@@ -1,5 +1,7 @@
-##Use cases
+## Use cases
 
-- Use [ObjectPropertyUtils.createPropertyMap]() for a map that wraps any object and exposes only the given [ObjectProperty]()
-- Use [ObjectPropertyUtils.diff]() to compare 2 objects of the same type
-- More elaborated examples can be found under [examples]()
+Please refer to the [examples]() source tree for example use cases.
+
+Currently there are
+1. [CompareAndReportMain]() shows how to compare 2 objects using DOP.
+2. [DateFormatExamplesMain]() shows a Swing table backed by a list of objects. Columns are built using properties.
